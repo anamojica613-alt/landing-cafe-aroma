@@ -1,5 +1,8 @@
 # ☕ Café Aroma: landing page
 
+**🔗 Demo en vivo:** https://landing-cafe-aroma.vercel.app
+
+
 Landing page responsive para una cafetería de especialidad, hecha con **React + Vite**.
 
 ## Funcionalidades
